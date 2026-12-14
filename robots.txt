@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nikkis-beauty-salon.vercel.app/sitemap.xml
